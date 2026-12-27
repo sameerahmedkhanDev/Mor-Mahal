@@ -7,6 +7,13 @@
   Object.entries({ deep, mid, gold, paper, accent }).forEach(([k, v]) => document.documentElement.style.setProperty('--' + k, v));
   if (royalWeddingTheme) document.body.classList.add('royal-wedding-theme');
   const h = (s) => String(s ?? '').replace(/[&<>"']/g, c => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
+  const eventType = (event) => {
+    const name = String(event).toLowerCase().replace(/[^a-z]/g, '');
+    if (name.includes('mehendi') || name.includes('mehndi')) return 'mehendi';
+    if (name.includes('nikah')) return 'nikah';
+    if (name.includes('walima')) return 'walima';
+    return '';
+  };
   const safe = (u) => /^(https:\/\/|assets\/)/.test(u) ? (u.startsWith('assets/') ? '../../' + u : u) : '';
   const whatsappNumber = String(D.whatsapp || '').replace(/\D/g, '');
   const whatsappReady = whatsappNumber.length >= 8 && whatsappNumber.length <= 15;
@@ -78,8 +85,8 @@
       ${cal ? `<a class="btn" href="${cal}" target="_blank" rel="noopener">Add to calendar</a>` : ''}
       <a class="btn" href="${map(D.venue)}" target="_blank" rel="noopener">Get directions</a>
     </section>
-    ${D.events.length ? `<section class="reveal"><h2>The celebrations</h2>${D.events.map(e => `
-      <article><h3>${h(e.event)}</h3><p>${h(nice(e.date))} · ${h(clock(e.time))}<br>${h(e.venue)}</p>
+    ${D.events.length ? `<section class="reveal celebrations"><h2>The celebrations</h2>${D.events.map(e => `
+      <article class="wedding-event" data-event-type="${eventType(e.event)}"><h3>${h(e.event)}</h3><p>${h(nice(e.date))} · ${h(clock(e.time))}<br>${h(e.venue)}</p>
       <a href="${map(e.venue)}" target="_blank" rel="noopener">Location</a></article>`).join('')}</section>` : ''}
     <section class="reveal"><h2>Dress code</h2><p>${h(D.dress)}</p><h2>A note</h2><p>${h(D.note)}</p></section>
     <section class="reveal"><h2>Will you join us?</h2>
