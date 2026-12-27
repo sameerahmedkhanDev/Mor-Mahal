@@ -19,7 +19,7 @@
         n2:'Bilal',
         host:'Mr. & Mrs. Kamran Ahmed',
         photo:'',
-        music:'',
+        music:'assets/music/radha.mp3',
         whatsapp:'',
         dress:'Emerald, teal and gold',
         note:'Your prayers and presence are the greatest gift.',

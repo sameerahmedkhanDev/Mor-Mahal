@@ -542,4 +542,34 @@ body.royal-wedding-theme main.royal-wedding-main footer{
   opacity:.78;
  }
 }
+body.royal-wedding-theme #opener .couple-names{
+ position:relative;
+ z-index:3;
+ width:min(92vw,760px);
+ max-width:92vw;
+ margin:0;
+ padding:clamp(10px,2.5vh,18px) clamp(12px,4vw,28px);
+ border:1px solid #e6c36acc;
+ border-radius:16px;
+ background:linear-gradient(135deg,rgba(2,22,20,.96),rgba(3,48,39,.94));
+ box-shadow:0 10px 30px #0009,inset 0 0 24px #e6c36a12;
+ font-size:clamp(2rem,9vw,4.3rem);
+ line-height:1.05;
+ text-shadow:0 2px 3px #000,0 4px 14px #000;
+}
+body.royal-wedding-theme main.royal-wedding-main .hero>.couple-names{
+ position:relative;
+ z-index:3;
+ width:min(94%,680px);
+ max-width:94%;
+ margin:14px auto;
+ padding:clamp(8px,2vh,14px) clamp(12px,4vw,26px);
+ border:1px solid #e6c36acc;
+ border-radius:16px;
+ background:linear-gradient(135deg,rgba(2,22,20,.94),rgba(3,48,39,.9));
+ box-shadow:0 10px 30px #0009,inset 0 0 24px #e6c36a12;
+ font-size:clamp(2.2rem,9vw,4.5rem);
+ line-height:1.06;
+ text-shadow:0 2px 3px #000,0 4px 14px #000;
+}
 

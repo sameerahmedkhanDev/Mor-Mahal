@@ -37,7 +37,7 @@
     <div class="royal-frame"></div>
     <span class="crown" aria-hidden="true">${emblem}</span>
     <p class="kicker open-kicker">${h(D.host)} ${verb} you</p>
-    <h1 class="script open-name">${names}</h1>
+    <h1 class="script open-name couple-names">${names}</h1>
     ${royalWeddingTheme ? `<div class="opening-details">
       <p class="opening-blessing">Bismillah ir-Rahman ir-Raheem</p>
       <p>${h(D.heading)}</p>
@@ -57,7 +57,7 @@
       <div class="icon">${emblem}</div>
       ${royalWeddingTheme ? `<p class="royal-wedding-host">${h(D.host)} ${verb} you</p>` : ''}
       <p class="kicker">${h(D.heading)}</p>
-      <h1 class="script">${names}</h1>
+      <h1 class="script couple-names">${names}</h1>
       ${safe(D.photo) ? `<div class="photo-frame"><img class="photo" src="${h(safe(D.photo))}" alt="Photo"><img class="photo-frame-overlay" src="../../assets/images/photo-frame.webp" alt="" aria-hidden="true"></div>` : ''}
       ${royalWeddingTheme ? `<div class="opening-details">
         <p class="opening-blessing">Bismillah ir-Rahman ir-Raheem</p>
